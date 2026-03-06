@@ -1,4 +1,5 @@
 // OpenWeatherMap API Key
+// OpenWeatherMap API Key
 const apiKey = "YOUR_API_KEY";
 
 // Hardcoded city
